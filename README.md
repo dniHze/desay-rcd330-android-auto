@@ -51,6 +51,8 @@ CarLife must be enabled in the unit's coding: without it, AppConnect shows no ti
 
 - **Settings > Appearance:** the menus' color (amber, red, blue, or as the car is coded) and the
   start screen picture, kept over the car's coding.
+- **Station names on the FM presets:** a preset tile shows the station's RDS name in place of its
+  frequency, once the unit has heard that station.
 - **Logs on a card:** an `aa-logs` folder on an SD card or USB stick gets the unit's logs, one
   folder per boot.
 - **Switches:** `aa-off` / `aa-on`, `aa-lang-off`, `aa-appearance-off` files on a card turn each
