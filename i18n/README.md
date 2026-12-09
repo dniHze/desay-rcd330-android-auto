@@ -147,7 +147,7 @@ pop-up hook and the apps' own texts.
   code, to the chosen language's text in `aa_lang.bin`, only if every word is the stock one.
 - **No Bluetooth pop-ups over Android Auto** (`lib/bluetooth.cpp`): the Bluetooth app's pop-ups
   are held back while the shim's `/tmp/run/aa/ontop` says Android Auto is on screen.
-- **Settings > Appearance** (`lib/appearance.cpp`): the color theme (Automatic, Amber, Red, Blue)
+- **Settings > Appearance** (`lib/appearance.cpp`): the color theme (Automatic, Amber, Red, Blue, Green)
   and the start screen (Automatic or one of twelve pictures). The choice lives in
   `/storage/data/data/aa/appearance`; the launcher app's color is hooked while one is chosen, and
   the start screen's index is written to the NOR flash, where the coding keeps its own.

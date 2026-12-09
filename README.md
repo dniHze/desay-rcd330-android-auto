@@ -49,7 +49,7 @@ CarLife must be enabled in the unit's coding: without it, AppConnect shows no ti
 
   🇨🇿 CS / 🇩🇰 DA / 🇩🇪 DE / 🇺🇸 EN / 🇪🇸 ES / 🇭🇷 HR / 🇮🇹 IT / 🇭🇺 HU / 🇳🇱 NL / 🇵🇱 PL / 🇵🇹 PT / 🇷🇴 RO / 🇫🇮 FI / 🇸🇪 SV / 🇹🇷 TR / 🇺🇦 UK / 🇨🇳 ZH
 
-- **Settings > Appearance:** the menus' color (amber, red, blue, or as the car is coded) and the
+- **Settings > Appearance:** the menus' color (amber, red, blue, green, or as the car is coded) and the
   start screen picture, kept over the car's coding.
 - **Logs on a card:** an `aa-logs` folder on an SD card or USB stick gets the unit's logs, one
   folder per boot.
