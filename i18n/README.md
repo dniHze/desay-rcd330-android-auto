@@ -152,6 +152,9 @@ pop-up hook and the apps' own texts.
   `/storage/data/data/aa/appearance`; the launcher app's color is hooked while one is chosen, and
   the start screen's index is written to the NOR flash, where the coding keeps its own.
   `aa-appearance-off` or `AA_APPEARANCE=0` sets both back to the coding.
+- **Covers on the USB screen** (`lib/media.cpp`, `gen_media.py`): the media service already hands
+  the player each track's cover (`SVPPlayerState::SetID3`); the library loads it with Kanzi's own
+  image calls, crops it to a square and puts it where the music note's square is.
 
 More: [`docs/architecture.md`](../docs/architecture.md#languages-and-appearance).
 
