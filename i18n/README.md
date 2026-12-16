@@ -152,6 +152,13 @@ pop-up hook and the apps' own texts.
   `/storage/data/data/aa/appearance`; the launcher app's color is hooked while one is chosen, and
   the start screen's index is written to the NOR flash, where the coding keeps its own.
   `aa-appearance-off` or `AA_APPEARANCE=0` sets both back to the coding.
+- **Station names on the FM presets** (`lib/radio.cpp`, `gen_radio.py`): the radio app's RDS name
+  (PS) is counted per frequency while it plays; the name a frequency sent most often is its name
+  (stations also send song titles in PS), kept in `/storage/data/data/aa/stations`. A preset tile
+  with a name shows it, centred, in the tile's own centred layout widened to the tile; the others
+  stay stock. In the car, a newly learned name shows once the radio app starts again, not at a
+  station change or when a preset is stored. This shows the station NAME (text); per-station logo
+  images are a separate feature and are not part of this change.
 
 More: [`docs/architecture.md`](../docs/architecture.md#languages-and-appearance).
 
